@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -p project01.docx word/document.xml)",
+      "Bash(python3 -c \"import sys, re; t = sys.stdin.read\\(\\); t = re.sub\\(r'<w:p[^>]*>', '\\\\n<P>', t\\); t = re.sub\\(r'<[^>]+>', '', t\\); print\\(t\\)\")",
+      "Bash(unzip -p project02.docx word/document.xml)"
+    ]
+  }
+}
